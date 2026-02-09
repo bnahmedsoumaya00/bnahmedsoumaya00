@@ -5,9 +5,7 @@
 
 - 🔭 I’m currently working on [Pharmacy Managment System ](https://github.com/bnahmedsoumaya00/pharmacy-management-system)  and [Ai smart reciepe manager](https://github.com/bnahmedsoumaya00/AI_Smart_recipe_Manager)
 
-- 🌱 I’m currently learning **React native Three.js and other javascript frameworks and tools**
-
-- 💬 Ask me about **Java, flutter and Angular**
+- 🌱 I’m currently looking for freelance & work  opportunities !
 
 - 📫 How to reach me **soumaya.ben.ahmed.009@gmail.com**
 
