@@ -8,7 +8,7 @@
  
 <p><sub>a little darkness, a universe of purple</sub></p>
  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=C9A7FF&background=00000000&center=true&vCenter=true&width=750&lines=security+researcher+%E2%80%A2+penetration+tester;top+1%25+tryhackme+%E2%80%A2+top+11+tunisia+htb;hunting+prompt+injection+in+ai+agents;hungry+for+the+next+cve)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=C9A7FF&background=00000000&center=true&vCenter=true&width=750&lines=Security+Researcher+%E2%80%A2+Penetration+Tester;Top+1%25+Tryhackme+%E2%80%A2+Top+11+Tunisia+HTB)](https://git.io/typing-svg)
  
 </div>
  
