@@ -82,7 +82,7 @@
 | Advisory | Severity | Role | Status |
 |---|---|---|---|
 | [GHSA-25qp-c4w8-h2fr](https://github.com/open-nvr/open-nvr/security/advisories/GHSA-25qp-c4w8-h2fr) - Host Header Injection in Password Reset Allows Account Takeover | High 8.1 | Reporter |  CVE requested  |
-| [GHSA-c8mq-vg7c-mfqf](https://github.com/open-nvr/open-nvr/security/advisories/GHSA-c8mq-vg7c-mfqf) - Any active user can overwrite any installed app's registration and obtain its app key | Moderate 6.5 | Reporter |  CVE requested |
+| [GHSA-c8mq-vg7c-mfqf](https://github.com/open-nvr/open-nvr/security/advisories/GHSA-c8mq-vg7c-mfqf) - App key can write and delete searchable event text on cameras outside its roster, with no audit entry | Moderate 6.5 | Reporter |  CVE requested |
 | [GHSA-jw33-mhrx-x4r7](https://github.com/open-nvr/open-nvr/security/advisories/GHSA-jw33-mhrx-x4r7) - Any active user can overwrite any installed app's registration and obtain its app key | High 8.3 | Reporter |  CVE requested |
 
 </div>
